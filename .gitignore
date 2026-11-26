@@ -1,0 +1,8 @@
+/server
+/devicekey
+*.exe
+*.test
+*.log
+.env
+.env.*
+.vscode/
